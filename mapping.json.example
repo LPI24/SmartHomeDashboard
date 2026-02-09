@@ -1,0 +1,19 @@
+{
+    "SENSOR_ID_1": {
+        "house": "MY_HOME_01",
+        "owner": "Resident A",
+        "room_display": "Server Room"
+    },
+    "MAC_ADDRESS_1": {
+        "house": "MY_HOME_01",
+        "owner": "Resident A",
+        "room_display": "Kitchen",
+        "GPIO": 15
+    },
+    "DEVICE_NAME_1": {
+        "house": "MY_HOME_01",
+        "owner": "Resident A",
+        "room_display": "Bedroom",
+        "type": "contact"
+    }
+}
