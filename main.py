@@ -2,12 +2,14 @@ import adafruit_dht
 import board
 import paho.mqtt.client as mqtt
 import json
+import os
+from dotenv import load_dotenv
 from time import sleep
 from datetime import datetime
 #import uuid
 
 #sensor at rasperri pi
-
+load_dotenv()
 MQTT_BROKER = os.getenv("MQTT_BROKER")
 MQTT_PORT = 1883
 MQTT_TOPIC = "tele/sensor/temp_hum"
